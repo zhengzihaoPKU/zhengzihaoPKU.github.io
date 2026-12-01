@@ -80,7 +80,7 @@ redirect_from:
 <div class="news-year">2026</div>
 
 <div class="news-item">
-    <span class="news-date">2026-10</span>
+    <span class="news-date">2026-12</span>
     <span class="news-text"><span class="tag tag-paper">Paper</span> Three paper has been accepted to <strong>AAAI 2027</strong>!</span>
   </div>
 <div class="news-item">
