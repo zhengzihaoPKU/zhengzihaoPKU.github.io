@@ -81,7 +81,7 @@ redirect_from:
 
 <div class="news-item">
     <span class="news-date">2026-12</span>
-    <span class="news-text"><span class="tag tag-paper">Paper</span> We post a survey about <strong><a href="https://www.preprints.org/manuscript/202612.0221/v1">Efficient and Trustworthy Execution of Embodied AI</a>!</strong></span>
+    <span class="news-text"><span class="tag tag-paper">Paper</span> We release a survey about <strong><a href="https://www.preprints.org/manuscript/202612.0221/v1">Efficient and Trustworthy Execution of Embodied AI</a>!</strong></span>
   </div>
 <div class="news-item">
     <span class="news-date">2026-12</span>
