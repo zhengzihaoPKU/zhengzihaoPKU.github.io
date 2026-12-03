@@ -81,6 +81,10 @@ redirect_from:
 
 <div class="news-item">
     <span class="news-date">2026-12</span>
+    <span class="news-text"><span class="tag tag-paper">Paper</span> We post a survey about <strong><a href="https://www.preprints.org/manuscript/202612.0221/v1">Efficient and Trustworthy Execution of Embodied AI</a>!</span>
+  </div>
+<div class="news-item">
+    <span class="news-date">2026-12</span>
     <span class="news-text"><span class="tag tag-paper">Paper</span> Three paper has been accepted to <strong>AAAI 2027</strong>!</span>
   </div>
 <div class="news-item">
