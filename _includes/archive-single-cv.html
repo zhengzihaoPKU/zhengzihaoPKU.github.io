@@ -39,7 +39,7 @@
     {% if post.citation %}
       <p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p>
     {% elsif post.venue %}
-      <p class="archive__item-excerpt" itemprop="description">{{ post.venue }}, {{ post.date | date: "%Y" }}{% if post.status == 'accepted' %} · Accepted{% endif %}</p>
+      <p class="archive__item-excerpt" itemprop="description">{{ post.venue }}, {{ post.date | date: "%Y" }}{% if post.status == 'accepted' %} · Accepted{% elsif post.status == 'preprint' %} · Preprint{% endif %}</p>
     {% endif %}
     {% if post.collection == 'publications' %}
       <div class="publication-links">

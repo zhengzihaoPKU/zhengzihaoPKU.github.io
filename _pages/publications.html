@@ -100,6 +100,7 @@ author_profile: true
   }
   .tag-conf { background: #e8f4fd; color: #2b7ec1; }
   .tag-journal { background: #fef3e2; color: #c17b2b; }
+  .tag-preprint { background: #f0edf8; color: #7861a8; }
 
 </style>
 
@@ -116,13 +117,13 @@ author_profile: true
         {% assign publication_title = post.title | split: '] ' | last %}
         <div class="pub-card">
           <div class="pub-title">
-            <span class="pub-type-tag {% if post.category == 'conferences' %}tag-conf{% else %}tag-journal{% endif %}">{{ publication_label }}</span>
+            <span class="pub-type-tag {% if post.category == 'conferences' %}tag-conf{% elsif post.category == 'preprints' %}tag-preprint{% else %}tag-journal{% endif %}">{{ publication_label }}</span>
             <a href="{{ post.url | relative_url }}">{{ publication_title | escape }}</a>
           </div>
           {% if post.authors %}
             <div class="pub-authors">{{ post.authors | escape | replace: 'Zihao Zheng', '<strong>Zihao Zheng</strong>' }}</div>
           {% endif %}
-          <div class="pub-venue">{{ post.venue | escape }} · {{ post.date | date: "%b %Y" }}{% if post.status == 'accepted' %} · Accepted{% endif %}</div>
+          <div class="pub-venue">{{ post.venue | escape }} · {{ post.date | date: "%b %Y" }}{% if post.status == 'accepted' %} · Accepted{% elsif post.status == 'preprint' %} · Preprint{% endif %}</div>
           {% if post.image %}
             <div class="pub-preview publication-preview">
               <a href="{{ post.image | relative_url }}" aria-label="View full figure for {{ publication_title | escape }}">
