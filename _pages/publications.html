@@ -118,7 +118,7 @@ author_profile: true
         <div class="pub-card">
           <div class="pub-title">
             <span class="pub-type-tag {% if post.category == 'conferences' %}tag-conf{% elsif post.category == 'preprints' %}tag-preprint{% else %}tag-journal{% endif %}">{{ publication_label }}</span>
-            <a href="{{ post.url | relative_url }}">{{ publication_title | escape }}</a>
+            <a href="{{ post.link | default: post.url | relative_url }}">{{ publication_title | escape }}</a>
           </div>
           {% if post.authors %}
             <div class="pub-authors">{{ post.authors | escape | replace: 'Zihao Zheng', '<strong>Zihao Zheng</strong>' }}</div>
