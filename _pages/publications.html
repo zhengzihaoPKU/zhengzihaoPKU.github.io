@@ -123,7 +123,7 @@ author_profile: true
           {% if post.authors %}
             <div class="pub-authors">{{ post.authors | escape | replace: 'Zihao Zheng', '<strong>Zihao Zheng</strong>' }}</div>
           {% endif %}
-          <div class="pub-venue">{{ post.venue | escape }} · {{ post.date | date: "%b %Y" }}{% if post.status == 'accepted' %} · Accepted{% elsif post.status == 'preprint' %} · Preprint{% endif %}</div>
+          <div class="pub-venue">{{ post.venue | escape }} · {% if post.date_precision == 'year' %}{{ post.date | date: "%Y" }}{% else %}{{ post.date | date: "%b %Y" }}{% endif %}{% if post.status == 'accepted' %} · Accepted{% elsif post.status == 'preprint' %} · Preprint{% endif %}</div>
           {% if post.image %}
             <div class="pub-preview publication-preview">
               <a href="{{ post.image | relative_url }}" aria-label="View full figure for {{ publication_title | escape }}">

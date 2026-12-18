@@ -81,7 +81,7 @@ redirect_from:
 
 <div class="news-item">
     <span class="news-date">2026-12</span>
-    <span class="news-text"><span class="tag tag-paper">Paper</span> Two paper has been accepted by <strong>ICLR 2027!</strong></span>
+    <span class="news-text"><span class="tag tag-paper">Paper</span> Two paper has been accepted to![1797576639487](image/about/1797576639487.png) <strong>ICLR 2027!</strong></span>
   </div>
 <div class="news-item">
     <span class="news-date">2026-12</span>
